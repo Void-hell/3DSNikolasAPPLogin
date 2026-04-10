@@ -6,7 +6,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object ApiClient {
 
-    private val URL = "https://localhost:8080/"
+    private val URL = "//172.24.117.44:8080/"
 
     val instance : ApiService by lazy {
         val retrofit = Retrofit.Builder()

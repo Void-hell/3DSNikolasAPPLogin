@@ -11,5 +11,5 @@ interface ApiService {
     fun cadastrarUsuario(
        @Body usuario : Usuario
 
-    ): Call<String>
+    ): Call<Usuario>
 }
