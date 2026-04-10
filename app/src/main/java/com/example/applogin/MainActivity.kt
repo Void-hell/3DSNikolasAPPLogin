@@ -25,6 +25,11 @@ class MainActivity : AppCompatActivity() {
             var intent = Intent(this, Home::class.java)
             startActivity(intent);
         }
+        var btnCadastro = findViewById<Button>(R.id.btnCadastro);
+        btnCadastro.setOnClickListener {
+            var intent = Intent(this, Cadastro::class.java)
+            startActivity(intent);
+        }
         }
 
     }

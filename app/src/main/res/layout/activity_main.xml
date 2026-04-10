@@ -61,7 +61,7 @@
         tools:layout_editor_absoluteX="39dp" />
 
     <Button
-        android:id="@+id/button5"
+        android:id="@+id/btnCadastro"
         android:layout_width="134dp"
         android:layout_height="48dp"
         android:layout_marginStart="48dp"
