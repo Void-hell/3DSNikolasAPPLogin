@@ -54,26 +54,33 @@ class Cadastro : AppCompatActivity() {
 
             cadastroUsuario(usuario)
         }
-        fun cadastroUsuario(usuario: Usuario) {
-            apiService.cadastrarUsuario(usuario).enqueue(
-                object : Callback<String> {
-                    override fun onResponse(
-                        call: Call<String?>,
-                        response: Response<String?>
-                    ) {
-                        if(response.isSuccessful)
-                    }
 
-                    override fun onFailure(
-                        call: Call<String?>,
-                        t: Throwable
-                    ) {
-                        TODO("Not yet implemented")
-                    }
-                })
         }
+    fun cadastroUsuario(usuario: Usuario) {
+        apiService.cadastrarUsuario(usuario).enqueue(
+            object : Callback<String> {
+                override fun onResponse(
+                    call: Call<String?>,
+                    response: Response<String?>
+                ) {
+                    if(response.isSuccessful){
+                        println(Toast.makeText(this@Cadastro, response.body(), Toast.LENGTH_LONG))
+                    }
+                }
 
-    }}
+                override fun onFailure(
+                    call: Call<String?>,
+                    t: Throwable
+                ) {
+                    println(Toast.makeText(this@Cadastro, t.message, Toast.LENGTH_LONG))
+                }
+            })
+
+    }
+
+    }
+
+
 
 
 
